@@ -26,7 +26,6 @@ The repository includes:
 - examples/ENL.mat: Extended node list used by the app
 - examples/model_info.mat: Saved model/result state used by the app
 - docs/ME362_PR2_Report.pdf: Original project report
-- media/fem_project_demo.mp4: Demo video of the project
 - resources/: Image resources used by the app
 
 ## How to Run
