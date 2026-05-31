@@ -1,0 +1,36 @@
+!!!!!!!!!!The format of the imported design should be exactly like in this file!!!!!!!
+!!!!!!!!!!Coordinates of the nodes and start/end node numbers of the elements can be modified!!!!!!!
+!!!!!!!!!!DO NOT CHANGE BOUNDRY CONDITIONS!!!!!!!!!!!!!
+MESH    dimension 3 ElemType Quadrilateral  Nnode 4
+Coordinates
+1   -5   0   0
+2   0   0   0
+3   5   0   0
+4   -2.5   0   0
+5   2.5   0   0
+6   -2.5   1.6   0
+7   2.5   1.6   0
+8   0   1.6   0
+end coordinates
+
+Elements
+1   1   4
+2   4   2
+3   2   5
+4   3   5
+5   1   6
+6   6   2
+7   6   8
+8   8   7
+9   2   7
+10  2	8   
+11  7   3
+12  4   6
+13  7   5
+end elements
+
+Boundry_conditions
+1   -1   -1   0   0
+2   1   1   0   -100000  
+3   -1   -1   0   0
+end conditions

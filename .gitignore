@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+__MACOSX/
+._*
+
+# MATLAB temporary files
+*.asv
+*.m~
+*.mlx.autosave
+*.fig
+
+# Logs
+*.log
